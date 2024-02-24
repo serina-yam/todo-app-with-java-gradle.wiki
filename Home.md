@@ -1,0 +1,51 @@
+## 概要
+Todoを管理できるアプリです。
+
+元々は、Javaを学習して2年目のときに、使用したことがないGradleの学習と業務で使用していたThymeleafの理解を深めるために作成しました。<br />
+今回は、その追加を実装したものになります。
+
+<!-- TODO ## サービス構成図 -->
+
+## 使用技術一覧
+**フロントエンド:** JavaScript
+
+- フォーマッター: Prettier
+- CSSフレームワーク: Bootstrap
+
+**バックエンド:** Java 17
+
+- フォーマッター: Prettier
+- テストフレームワーク: JUnit 5
+- 主要パッケージ: Spring Boot, Jacoco
+
+**DB:** postgreSQL
+
+**CI / CD:** GitHub Actions
+
+**認証:** Spring Security 5
+
+<!-- TODO ## 技術選定理由 -->
+
+
+## 主要対応一覧
+
+### 機能
+
+- GitHub・Googleアカウントを利用したログイン機能
+- ユーザー名, パスワードでのユーザー登録 / ログイン機能
+- Todoの取得 / 追加 / 更新 / 削除機能
+
+### 画面
+
+- ログイン画面
+- ユーザー登録画面
+- 一覧画面
+- Todo追加画面
+
+## ER図
+
+![er](https://github.com/serina-yam/todo-app-with-java-gradle/assets/64587946/d310fbd9-133c-45b7-8206-fe040cb2036e)
+
+## 画面遷移図
+
+[Figma 画面遷移図](https://www.figma.com/file/HELA6mNzMQI2FZv8zYIKP2/Todo-App-with-Java-Gradle?type=design&node-id=58%3A113&mode=design&t=crSMdl516BU72YLb-1)
