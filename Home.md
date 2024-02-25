@@ -1,4 +1,8 @@
 ## 概要
+![service-image](https://github.com/serina-yam/todo-app-with-java-gradle/assets/64587946/5ce7ec25-6cf2-46e5-a812-9a74401ac9a4)
+![GitHub code size in bytes](https://img.shields.io/github/languages/code-size/serina-yam/todo-app-with-java-gradle)
+![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/serina-yam/todo-app-with-java-gradle/build-and-test.yml?logo=github&label=CI%2FCD&color=%23008080)
+
 Todoを管理できるアプリです。
 
 元々は、Javaを学習して2年目のときに、使用したことがないGradleの学習と業務で使用していたThymeleafの理解を深めるために作成しました。<br />
