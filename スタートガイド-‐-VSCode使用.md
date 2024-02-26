@@ -1,5 +1,6 @@
 ## スタートガイド
 VSCodeを使用する場合
+### 💻 ローカル環境構築方法
 
 #### 1. リポジトリをローカル環境にクローン
 
@@ -21,27 +22,68 @@ git clone https://github.com/serina-yam/todo-app-with-java-gradle.git
 - 上部メニューの表示＞コマンドパレットを選択
 ![開発コンテナ_コンテナでリビルドして再度開く](https://github.com/serina-yam/todo-app-with-java-gradle/assets/64587946/9a9993c6-ea74-456b-9f31-ed81b1466d13)
 
+#### 5. application.properties の置き換え
 
-#### 5. アプリケーションを起動
+以下にあるファイルを、AWS S3 で配布したファイルに置き換えてください。<br />
+パス： app/src/main/resources/application.properties<br />
+
+コマンドを使用する場合の例です。
+
+```zsh
+mv -f /Users/XXXXXX/Desktop/application.properties app/src/main/resources/application.properties
+```
+
+#### 6. アプリケーションを起動
 
 左メニュー：エクスプローラーのJAVA PROJECTSから、todo-app-with-java-gradleの起動ボタンをクリックして起動する。
 ![JAVA PROJECTSからアプリケーションを起動](https://github.com/serina-yam/todo-app-with-java-gradle/assets/64587946/c78d4bf9-5016-456f-8f66-08486b4a349b)
 ![JAVA PROJECTSからアプリケーションを起動_確認](https://github.com/serina-yam/todo-app-with-java-gradle/assets/64587946/a3597f1c-7b8b-426c-a15c-44565e2300ed)
 
-#### 6. ブラウザで確認
+#### 7. ブラウザで確認
 
 http://localhost:8080
 
-#### 7.テスト実行
+#### 8. データベース確認
 
-左メニュー：テストから実行したい箇所で起動ボタンをクリックして起動する
+左メニュー：PostgreSQLから+ボタン(Add Connection)でDB情報を入力し接続する
+DB情報は、propertiesファイルに記載されています。
+![show-db](https://github.com/serina-yam/todo-app-with-java-gradle/assets/64587946/ae87c74c-0f96-4c16-84e9-83644750a3ae)
 
-![test実行](https://github.com/serina-yam/todo-app-with-java-gradle/assets/64587946/4104b948-d54d-49c1-a4d8-91998fa7960d)
 
-#### 8.ビルド時に作成されたテスト結果を見る
+### ⛏️ ビルド方法
 
-リモート接続を解除した状態でターミナルを開き、ルートディレクトで以下のコマンドを実行する。
+#### 1. ビルド
 
 ```zsh
-make open-test-result
+make build
 ```
+
+#### 2. クリーンアップ
+
+```zsh
+make clean
+```
+
+### ⛑️ テスト実行方法
+
+#### 1. テスト実行
+
+左メニュー：テストから実行したい箇所で起動ボタンをクリックして起動する
+![test実行](https://github.com/serina-yam/todo-app-with-java-gradle/assets/64587946/4104b948-d54d-49c1-a4d8-91998fa7960d)
+
+#### 2.ビルド時に作成されたテスト結果を見る
+
+```zsh
+make show-test
+```
+表示されたhtmlをLive Serverで開く
+![open-test-with-live-server](https://github.com/serina-yam/todo-app-with-java-gradle/assets/64587946/29d4eb9d-a473-4bb5-8639-442968aa80e5)
+
+#### 3.ビルド時に作成されたカバレッジ結果を見る
+
+```zsh
+make show-coverage
+```
+表示されたhtmlをLive Serverで開く
+![open-coverage-with-live-server](https://github.com/serina-yam/todo-app-with-java-gradle/assets/64587946/fdccba53-310c-40ee-b01a-3e2e3ef5f4ee)
+
