@@ -8,7 +8,10 @@ Todoを管理できるアプリです。
 元々は、Javaを学習して2年目のときに、使用したことがないGradleの学習と業務で使用していたThymeleafの理解を深めるために作成しました。<br />
 今回は、その追加実装をしたものになります。
 
-<!-- TODO ## サービス構成図 -->
+## サービス構成図
+
+![Diagram](https://github.com/serina-yam/todo-app-with-java-gradle/assets/64587946/9cfbfbe3-5272-4ee0-b64d-df00db43511d)
+
 
 ## 使用技術一覧
 **フロントエンド:** JavaScript
