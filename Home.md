@@ -14,6 +14,7 @@ Todoを管理できるアプリです。
 **フロントエンド:** JavaScript
 
 - フォーマッター: Prettier
+- テンプレードエンジン: Thymeleaf
 - CSSフレームワーク: Bootstrap
 
 **バックエンド:** Java 17
