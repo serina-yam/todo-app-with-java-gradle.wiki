@@ -10,7 +10,7 @@ Todoを管理できるアプリです。
 
 ## サービス構成図
 
-![Diagram](https://github.com/serina-yam/todo-app-with-java-gradle/assets/64587946/9cfbfbe3-5272-4ee0-b64d-df00db43511d)
+![Diagram](https://github.com/serina-yam/todo-app-with-java-gradle/assets/64587946/afbeebf7-02c7-4f0c-8ec2-0aaaa597e1c1)
 
 
 ## 使用技術一覧
