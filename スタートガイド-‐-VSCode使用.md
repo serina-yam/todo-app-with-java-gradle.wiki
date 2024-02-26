@@ -1,5 +1,7 @@
 ## スタートガイド
-VSCodeを使用する場合
+VSCodeでの実行方法を記載します。<br />
+コマンドでの実行方法は、「[README](https://github.com/serina-yam/todo-app-with-java-gradle)」を参照してください。
+
 ### 💻 ローカル環境構築方法
 
 #### 1. リポジトリをローカル環境にクローン
