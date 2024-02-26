@@ -29,7 +29,7 @@ Todoを管理できるアプリです。
 
 **認証:** Spring Security 5
 
-**ローカル実行環境:** Docker / DOcker Compose
+**ローカル実行環境:** Docker / Docker Compose
 
 <!-- TODO ## 技術選定理由 -->
 
