@@ -55,7 +55,7 @@ Todoを管理できるアプリです。
 
 ## ER図
 
-![er](https://github.com/serina-yam/todo-app-with-java-gradle/assets/64587946/d310fbd9-133c-45b7-8206-fe040cb2036e)
+![er](https://github.com/serina-yam/todo-app-with-java-gradle/assets/64587946/9e7e028a-a2fe-4948-bb49-8fac2b029535)
 
 ## 画面遷移図
 
