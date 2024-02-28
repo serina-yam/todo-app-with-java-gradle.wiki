@@ -35,8 +35,10 @@ Todoを管理できるアプリです。
 
 **ローカル実行環境:** Docker / Docker Compose
 
-<!-- TODO ## 技術選定理由 -->
+## 技術選定理由
+理由や躓いた点はZennにまとめています。
 
+[Java(gradle) × postgreSQL × Dockerで作成したTodoアプリを作成するまで〜技術選定理由・躓いた点まとめ〜](https://zenn.dev/serina_yam/articles/e4ccceb7444ab9)
 
 ## 主要対応一覧
 
